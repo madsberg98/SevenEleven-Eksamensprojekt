@@ -8,4 +8,5 @@
   </Folder>
   <Project Path="SevenEleven.Core/SevenEleven.Core.csproj" />
   <Project Path="SevenEleven.WPF/SevenEleven.WPF.csproj" />
+  <Project Path="SevenEleven.Tests/SevenEleven.Tests.csproj" />
 </Solution>
